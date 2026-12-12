@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare - NGO Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <h2>FoodShare</h2>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="index.html#donate">Donate Food</a>
+                <a href="ngo.html">NGO Dashboard</a>
+            </div>
+        </nav>
+    </header>
+
+    <section id="dashboard">
+        <h2>NGO Dashboard</h2>
+        <p>Manage and track available food donations.</p>
+
+        <div class="dashboard-stats">
+            <div class="stat-card">
+                <h3 id="availableCount">0</h3>
+                <p>Available Donations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="claimedCount">0</h3>
+                <p>Claimed Donations</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="deliveredCount">0</h3>
+                <p>Delivered Donations</p>
+            </div>
+        </div>
+
+        <h2>Food Donations</h2>
+
+        <div class="donation-filters">
+            <input
+                type="text"
+                id="searchFood"
+                placeholder="Search food..."
+            >
+
+            <select id="categoryFilter">
+                <option value="all">All Categories</option>
+                <option value="Cooked Food">Cooked Food</option>
+                <option value="Fruits and Vegetables">Fruits and Vegetables</option>
+                <option value="Bakery Items">Bakery Items</option>
+                <option value="Packaged Food">Packaged Food</option>
+            </select>
+
+            <select id="statusFilter">
+                <option value="all">All Status</option>
+                <option value="available">Available</option>
+                <option value="claimed">Claimed</option>
+                <option value="delivered">Delivered</option>
+            </select>
+        </div>
+
+        <div id="ngoDonationList"></div>
+    </section>
+
+    <footer>
+        <p>© 2026 FoodShare | Share Food, Spread Happiness</p>
+    </footer>
+
+    <script src="ngo.js"></script>
+
+</body>
+</html>
